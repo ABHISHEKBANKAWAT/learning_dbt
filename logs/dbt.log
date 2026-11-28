@@ -1,0 +1,29 @@
+[0m12:41:25.860536 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A511F15010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A511000410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A512E93C50>]}
+
+
+============================== 12:41:25.869978 | 60d2bdd7-3a92-481b-9376-b4b1275c304f ==============================
+[0m12:41:25.869978 [info ] [MainThread]: Running with dbt=1.10.8
+[0m12:41:25.870506 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\abhi9\\.dbt', 'log_path': 'logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt init airbnb', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m12:41:26.002857 [debug] [MainThread]: Starter project path: C:\Users\abhi9\OneDrive\Desktop\learning_dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m12:41:26.025897 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:41:26.026365 [info ] [MainThread]: Setting up your profile.
+[0m12:41:34.530599 [info ] [MainThread]: Profile airbnb written to C:\Users\abhi9\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m12:41:34.531914 [debug] [MainThread]: Command `dbt init` succeeded at 12:41:34.531799 after 8.75 seconds
+[0m12:41:34.532181 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A512ED2FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A5119928D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A512F2E140>]}
+[0m12:41:34.532452 [debug] [MainThread]: Flushing usage events
+[0m12:41:35.892788 [debug] [MainThread]: An error was encountered while trying to flush usage events

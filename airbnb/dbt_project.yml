@@ -4,6 +4,7 @@
 name: 'airbnb'
 version: '1.0.0'
 
+
 # This setting configures which "profile" dbt uses for this project.
 profile: 'airbnb'
 
@@ -21,6 +22,9 @@ clean-targets:         # directories to be removed by `dbt clean`
   - "target"
   - "dbt_packages"
 
+data_tests:
+  +store_failures: true
+  +schema: _test_failures
 
 # Configuring models
 # Full documentation: https://docs.getdbt.com/docs/configuring-models
@@ -31,5 +35,8 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   airbnb:
     # Config indicated by + and applies to all files under models/example/
-    example:
-      +materialized: view
+    +materialized: view
+    dim:
+      +materialized: table
+    src:
+      +materialized: ephemeral
